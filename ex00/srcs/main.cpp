@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yosherau <yosherau@student.42kl.edu.my>    +#+  +:+       +#+        */
+/*   By: yosherau <yosherau@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 22:07:26 by yosherau          #+#    #+#             */
-/*   Updated: 2026/12/18 11:11:32 by yosherau         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:15:28 by yosherau         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ int	checkInputFile(std::string filename)
 
 int	main(int argc, char *argv[])
 {
-
+	BitcoinExchange btc;
 	if (argc != 2)
 		printErrorMessage(INV_ARG_COUNT);
 	// if (checkInputFile(argv[1]))
