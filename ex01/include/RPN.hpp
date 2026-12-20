@@ -6,7 +6,7 @@
 /*   By: yosherau <yosherau@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 18:38:22 by yosherau          #+#    #+#             */
-/*   Updated: 2026/12/19 20:42:06 by yosherau         ###   ########.fr       */
+/*   Updated: 2026/12/20 12:35:16 by yosherau         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,12 @@
 # include <cstdlib>
 # include <string>
 # include <iostream>
+# include <sstream>
 
 class RPN
 {
 	// int					result;
-	std::stack<char>	rpn;
+	std::stack<std::string>	rpn;
 
 	public:
 		RPN(void);
